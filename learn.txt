@@ -1,0 +1,18 @@
+ EBS, ECS, EKS, Fargate, S3 bucket, Cloudwatch and related AWS services. [ Must Have]
+
+
+Terraform / cloudformation
+Kubernetes / EKS  - Clustering and maintenance.
+Ingress
+Containerization
+Lamda
+EC2
+Rest other AWS area.
+
+
+
+Aws Cloud Architect
+Reliable Group
+Posted by Kansal Corporate Solutions:
+
+VPC, Transit Gateway, Private Endpoints, Subnets, Routing, Firewalls).
